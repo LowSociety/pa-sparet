@@ -8637,5 +8637,125 @@
         "lng": -51.7215717
       }
     ]
+  },
+  {
+    "date": "18 september 2026",
+    "locations": [
+      { "name": "Boston", "lat": 42.3600825, "lng": -71.0588801 },
+      { "name": "Skara", "lat": 58.3860128, "lng": 13.4393282 },
+      { "name": "Oslo", "lat": 59.9138688, "lng": 10.7522454 }
+    ]
+  },
+  {
+    "date": "25 september 2026",
+    "locations": [
+      { "name": "Östersund", "lat": 63.1766832, "lng": 14.6360681 },
+      { "name": "Porto", "lat": 41.1579438, "lng": -8.629105299999999 },
+      { "name": "Amman", "lat": 31.9539494, "lng": 35.910635 }
+    ]
+  },
+  {
+    "date": "2 oktober 2026",
+    "locations": [
+      { "name": "Växjö", "lat": 56.8790044, "lng": 14.8058522 },
+      { "name": "Buenos Aires", "lat": -34.6036844, "lng": -58.3815591 },
+      { "name": "Warszawa", "lat": 52.2296756, "lng": 21.0122287 }
+    ]
+  },
+  {
+    "date": "9 oktober 2026",
+    "locations": [
+      { "name": "Halmstad", "lat": 56.6743748, "lng": 12.8577884 },
+      { "name": "Monaco", "lat": 43.73841760000001, "lng": 7.424615799999999 },
+      { "name": "Los Angeles", "lat": 34.0522342, "lng": -118.2436849 }
+    ]
+  },
+  {
+    "date": "16 oktober 2026",
+    "locations": [
+      { "name": "Prag", "lat": 50.0755381, "lng": 14.4378005 },
+      { "name": "Kuala Lumpur", "lat": 3.139003, "lng": 101.686855 },
+      { "name": "Norrköping", "lat": 58.587745, "lng": 16.192421 }
+    ]
+  },
+  {
+    "date": "23 oktober 2026",
+    "locations": [
+      { "name": "Smögen", "lat": 58.3633243, "lng": 11.2367763 },
+      { "name": "Palma de Mallorca", "lat": 39.6013107, "lng": 2.6387795 },
+      { "name": "Bornholm", "lat": 55.1602, "lng": 14.8669 }
+    ]
+  },
+  {
+    "date": "30 oktober 2026",
+    "locations": [
+      { "name": "Kristianstad", "lat": 56.0293936, "lng": 14.1566778 },
+      { "name": "Turin", "lat": 45.070312, "lng": 7.686856499999999 },
+      { "name": "Tunis", "lat": 36.8064948, "lng": 10.1815316 }
+    ]
+  },
+  {
+    "date": "6 november 2026",
+    "locations": [
+      { "name": "Glasgow", "lat": 55.864237, "lng": -4.251806 },
+      { "name": "Anchorage", "lat": 61.2175758, "lng": -149.8996785 },
+      { "name": "Skellefteå", "lat": 64.750244, "lng": 20.950917 }
+    ]
+  },
+  {
+    "date": "13 november 2026",
+    "locations": [
+      { "name": "Manila", "lat": 14.5995124, "lng": 120.9842195 },
+      { "name": "Düsseldorf", "lat": 51.2277411, "lng": 6.7734556 },
+      { "name": "Ystad", "lat": 55.4295051, "lng": 13.8200308 }
+    ]
+  },
+  {
+    "date": "20 november 2026",
+    "locations": [
+      { "name": "Austin", "lat": 30.267153, "lng": -97.7430608 },
+      { "name": "Vilnius", "lat": 54.6871555, "lng": 25.2796514 },
+      { "name": "Tärnaby", "lat": 65.7133, "lng": 15.2603 }
+    ]
+  },
+  {
+    "date": "27 november 2026",
+    "locations": [
+      { "name": "Visby", "lat": 57.6348, "lng": 18.29484 },
+      { "name": "Bordeaux", "lat": 44.837789, "lng": -0.57918 },
+      { "name": "Toronto", "lat": 43.653226, "lng": -79.3831843 }
+    ]
+  },
+  {
+    "date": "4 december 2026",
+    "locations": [
+      { "name": "Mora", "lat": 61.004878, "lng": 14.537003 },
+      { "name": "Colombo", "lat": 6.9270786, "lng": 79.861243 },
+      { "name": "Tirana", "lat": 41.3275459, "lng": 19.8186982 }
+    ]
+  },
+  {
+    "date": "11 december 2026",
+    "locations": [
+      { "name": "Mombasa", "lat": -4.0434771, "lng": 39.6682065 },
+      { "name": "Luleå", "lat": 65.584819, "lng": 22.1567026 },
+      { "name": "Southampton", "lat": 50.9105468, "lng": -1.4049018 }
+    ]
+  },
+  {
+    "date": "18 december 2026",
+    "locations": [
+      { "name": "Arvika", "lat": 59.6548534, "lng": 12.592136 },
+      { "name": "Medellín", "lat": 6.2476376, "lng": -75.5658153 },
+      { "name": "Honolulu", "lat": 21.3098845, "lng": -157.8581401 }
+    ]
+  },
+  {
+    "date": "25 december 2026",
+    "locations": [
+      { "name": "Åmål", "lat": 59.05111699999999, "lng": 12.6977323 },
+      { "name": "San Sebastián", "lat": 43.318334, "lng": -1.9812313 },
+      { "name": "New York", "lat": 40.7127753, "lng": -74.0059728 }
+    ]
   }
 ]
